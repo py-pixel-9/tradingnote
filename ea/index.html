@@ -513,25 +513,25 @@
                 실시간 운용 결과
             </h3>
             <p style="font-size:13px; color:var(--text-dim); line-height:1.7; margin-bottom:24px;">
-                MT4 실제 운용 잔고 그래프
+                MT4 실제 운용 잔고 그래프 · 2026년 5월 12일부터 약 7개월 반
             </p>
 
             <!-- MT4 운용 결과 이미지 -->
             <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:14px; text-align:center;">
-                <img src="./backtest-result.png" alt="MT4 운용 결과 그래프" style="max-width:100%; height:auto; border-radius:8px; display:block; margin:0 auto;">
+                <img src="./live-result-202612.png" alt="MT4 운용 결과 그래프" style="max-width:100%; height:auto; border-radius:8px; display:block; margin:0 auto;">
             </div>
             <p style="font-size:12px; color:var(--gold); margin-bottom:24px; text-align:center; font-weight:600;">
                 * 유튜브 영상 참고
             </p>
 
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px;">
-                <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:24px; text-align:center;">
+            <div style="display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; margin-bottom:20px;">
+                <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:24px 10px; text-align:center;">
                     <div style="font-size:11px; color:var(--text-dim); font-weight:700; letter-spacing:1px; margin-bottom:12px;">총 수익률</div>
-                    <div style="font-size:32px; font-weight:900; color:var(--mint);">+117%</div>
+                    <div style="font-size:clamp(22px,6.5vw,32px); font-weight:900; color:var(--mint);">+571%</div>
                 </div>
-                <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:24px; text-align:center;">
-                    <div style="font-size:11px; color:var(--text-dim); font-weight:700; letter-spacing:1px; margin-bottom:12px;">월 평균 수익</div>
-                    <div style="font-size:32px; font-weight:900; color:var(--mint);">약 +53%</div>
+                <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:24px 10px; text-align:center;">
+                    <div style="font-size:11px; color:var(--text-dim); font-weight:700; letter-spacing:1px; margin-bottom:12px;">월 평균 수익 <span style="display:inline-block;">(시작 원금 기준)</span></div>
+                    <div style="font-size:clamp(22px,6.5vw,32px); font-weight:900; color:var(--mint);">약 +76%</div>
                 </div>
             </div>
 
@@ -618,125 +618,6 @@
         ※ 위 후기는 구독자분들의 실제 운용 결과이며, 수익을 보장하거나 동일한 결과를 약속하지 않습니다.
         시장 환경, 세팅값, 시드 규모, 대응 방식에 따라 결과는 달라질 수 있습니다.
     </p>
-
-    <!-- EA 정보 -->
-    <h2 class="section-title">▸ 제공 EA 안내</h2>
-
-    <div class="ea-card">
-        <div class="ea-card-header">
-            <div class="ea-icon">🔁</div>
-            <div>
-                <h2>Adaptive Mean-Reversion System</h2>
-                <span class="ea-card-tag">현재 베타 진행 중</span>
-            </div>
-        </div>
-        <p class="ea-card-desc">
-            레인지(횡보) 국면에서 통계적 평균회귀 우위를 취하는 반자동 매매 시스템.
-            추세장보다 박스권/횡보장에서 안정적으로 작동하며,
-            제가 1년 이상 실계좌로 운용 중인 검증된 시스템입니다.
-            세부 로직은 스터디 자산으로 보호되며, 멤버에게는 운용 방법이 제공됩니다.
-        </p>
-        <div class="stats-grid">
-            <div class="stat-box">
-                <div class="stat-label">전략</div>
-                <div class="stat-value gold" style="font-size:16px;">Mean-Reversion</div>
-            </div>
-            <div class="stat-box">
-                <div class="stat-label">상태</div>
-                <div class="stat-value" style="font-size:18px;">베타 진행 중</div>
-            </div>
-        </div>
-
-        <!-- 반자동 구조: 사람/시스템 역할 -->
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px;">
-            <div style="background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:20px;">
-                <h4 style="font-size:14px; font-weight:900; color:var(--gold); margin-bottom:10px;">👤 사람의 역할</h4>
-                <p style="font-size:12.5px; color:var(--text-dim); line-height:1.8;">
-                    · 시장 국면 판단<br>
-                    · 가동 · 중단 결정<br>
-                    · 이벤트 리스크 회피
-                </p>
-            </div>
-            <div style="background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:20px;">
-                <h4 style="font-size:14px; font-weight:900; color:var(--mint); margin-bottom:10px;">⚙️ 시스템의 역할</h4>
-                <p style="font-size:12.5px; color:var(--text-dim); line-height:1.8;">
-                    · 24시간 감시 · 실행<br>
-                    · 정해진 규칙의 반복<br>
-                    · 감정 없는 청산 관리
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <div class="ea-card">
-        <div class="ea-card-header">
-            <div class="ea-icon" style="background:var(--gold-dim);">📈</div>
-            <div>
-                <h2>Adaptive Momentum System</h2>
-                <span class="ea-card-tag">현재 베타 진행 중</span>
-            </div>
-        </div>
-        <p class="ea-card-desc">
-            확장(추세) 국면에서 통계적 모멘텀 우위를 취하는 시스템.
-            Mean-Reversion이 레인지에 강하다면, 이쪽은 추세 국면이 주 무대입니다.
-            두 시스템을 함께 운용하면 서로 다른 시장 국면을 커버합니다.
-        </p>
-        <div class="stats-grid">
-            <div class="stat-box">
-                <div class="stat-label">전략</div>
-                <div class="stat-value gold" style="font-size:18px;">Momentum</div>
-            </div>
-            <div class="stat-box">
-                <div class="stat-label">상태</div>
-                <div class="stat-value" style="font-size:18px;">베타 진행 중</div>
-            </div>
-        </div>
-    </div>
-
-    <!-- 함께 제공되는 인디케이터 -->
-    <h2 class="section-title">▸ 함께 제공되는 Market Regime Filter</h2>
-
-    <div style="background:linear-gradient(135deg, var(--card) 0%, var(--bg2) 100%); border:1px solid rgba(168,85,247,0.25); border-radius:16px; padding:30px; margin-bottom:20px; position:relative; overflow:hidden;">
-        <div style="position:absolute; top:-50px; right:-50px; width:180px; height:180px; background:radial-gradient(circle, rgba(168,85,247,0.25) 0%, transparent 70%); opacity:0.4; pointer-events:none;"></div>
-        <div style="position:relative;">
-            <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
-                <span style="display:inline-block; background:rgba(168,85,247,0.15); border:1px solid rgba(168,85,247,0.3); color:var(--purple); font-size:11px; font-weight:700; padding:4px 12px; border-radius:12px; letter-spacing:1px;">BONUS</span>
-                <span style="font-size:11px; color:var(--text-dim); font-weight:600;">Market Regime Filter (시장 국면 필터)</span>
-            </div>
-
-            <h3 style="font-size:24px; font-weight:900; margin-bottom:16px; line-height:1.4;">
-                EA의 진짜 승부는<br>
-                <span style="color:var(--purple);">가동 타이밍</span>에서 결정됩니다.
-            </h3>
-
-            <p style="font-size:14px; color:var(--text); line-height:1.8; margin-bottom:20px;">
-                시장은 <strong style="color:var(--purple);">75%가 횡보, 25%가 추세</strong>입니다.
-            </p>
-
-            <p style="font-size:14px; color:var(--text); line-height:1.8; margin-bottom:24px;">
-                지금 시장이 어느 환경에 있는지 시각적으로 판단해주는 인디케이터를 함께 제공합니다.
-                감이 아닌 <strong style="color:var(--gold);">데이터 기반</strong>으로
-                EA를 <strong style="color:var(--gold);">언제 가동하고, 언제 멈춰야 하는지</strong> 결정할 수 있습니다.
-            </p>
-
-            <!-- 시장 비율 시각화 -->
-            <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:20px;">
-                <div style="font-size:11px; color:var(--text-dim); font-weight:700; letter-spacing:1px; margin-bottom:14px;">시장 환경 분포</div>
-                <div style="display:flex; height:36px; border-radius:8px; overflow:hidden;">
-                    <div style="flex:75; background:linear-gradient(90deg, rgba(0,230,167,0.6), rgba(0,230,167,0.4)); display:flex; align-items:center; justify-content:center; color:var(--bg); font-weight:900; font-size:14px;">
-                        횡보 75%
-                    </div>
-                    <div style="flex:25; background:linear-gradient(90deg, rgba(255,211,42,0.6), rgba(255,211,42,0.4)); display:flex; align-items:center; justify-content:center; color:var(--bg); font-weight:900; font-size:14px;">
-                        추세 25%
-                    </div>
-                </div>
-                <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:11px; color:var(--text-dim);">
-                    <span>← 횡보 EA 활용 구간</span>
-                    <span>추세 EA 활용 구간 (추후) →</span>
-                </div>
-            </div>
-        </div>
-    </div>
 
     <!-- 신청 조건 -->
     <h2 class="section-title">▸ 신청 조건</h2>
